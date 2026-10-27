@@ -275,13 +275,22 @@ bash sh/run.sh
 ## 📝 Citation
 
 ```
-@misc{dang2025rainbowplusenhancingadversarialprompt,
-      title={RainbowPlus: Enhancing Adversarial Prompt Generation via Evolutionary Quality-Diversity Search}, 
-      author={Quy-Anh Dang and Chris Ngo and Truong-Son Hy},
-      year={2025},
-      eprint={2504.15047},
-      archivePrefix={arXiv},
-      primaryClass={cs.CL},
-      url={https://arxiv.org/abs/2504.15047}, 
+@inproceedings{dang2026rainbowplus,
+    title = "{R}ainbow{P}lus: Enhancing Adversarial Prompt Generation via Evolutionary Quality-Diversity Search",
+    author = "Dang, Quy-Anh  and
+      Ngo, Chris  and
+      Hy, Truong-Son",
+    editor = "Atanasova, Pepa  and
+      Haffari, Gholamreza  and
+      Wang, Minghan",
+    booktitle = "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing: Industry Track",
+    month = oct,
+    year = "2026",
+    address = "Budapest, Hungary",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.emnlp-industry.70/",
+    pages = "1179--1208",
+    ISBN = "979-8-89176-460-6",
+    abstract = "Large Language Models (LLMs) remain vulnerable to adversarial prompts that exploit safety mechanisms. Existing red-teaming methods face scalability challenges, computational bottlenecks, or limited attack diversity. We propose , a framework that reconceptualizes adversarial prompt generation as evolutionary quality-diversity search, where diverse attack strategies co-evolve across behavioral niches. introduces two synergistic innovations: (1) \textit{multi-element archives} that maintain populations of elite solutions per niche, and (2) \textit{parallel fitness evaluation} that replaces pairwise comparisons with efficient probabilistic scoring, achieving $\Theta(M)$ speedup (from $\Theta(M^2N)$ to $\Theta(MN)$). Experiments demonstrate superior performance: compared to Rainbow Teaming, generates $100\times$ more prompts (10,418 vs. 100) with higher attack success rates. Against nine state-of-the-art methods on HarmBench with 12 LLMs, achieves 81.1{\%} average ASR - surpassing AutoDAN-Turbo by 3.9 points - while being $9\times$ faster (1.45 vs. 13.50 hours). Code: https://github.com/knoveleng/rainbowplus"
 }
 ```
